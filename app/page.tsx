@@ -29,7 +29,7 @@ import Image from "next/image";
 import { FloatingParticles } from "@/components/floating-particles";
 import { TypingText } from "@/components/typing-text";
 import { ScrollReveal } from "@/components/scroll-reveal";
-
+import hivImage from "@/public/hiv.png";
 export default function Portfolio() {
   const skills = [
     "React",
@@ -60,119 +60,147 @@ export default function Portfolio() {
 
   const education = [
     {
-      degree: "Bachelor of Computer Science",
-      school: "University of Technology",
+      degree: "Software Engineering",
+      school: "FPT University - HCM Campus",
       location: "Ho Chi Minh City, Vietnam",
-      period: "2019 - 2023",
-      gpa: "3.8/4.0",
+      period: "2022 - Present (Expected graduation: 2026)",
+      gpa: "3.45/4.0",
       description:
         "Specialized in Software Engineering with focus on Web Development and User Interface Design.",
       achievements: [
-        "Dean's List (4 semesters)",
-        "Best Final Project Award",
-        "Programming Contest Winner",
-      ],
-    },
-    {
-      degree: "Frontend Development Bootcamp",
-      school: "TechMaster Academy",
-      location: "Online",
-      period: "2022",
-      gpa: "Completed with Distinction",
-      description:
-        "Intensive 6-month program covering modern frontend technologies and industry best practices.",
-      achievements: [
-        "Top 5% of cohort",
-        "Capstone Project Excellence",
-        "Peer Mentoring Award",
+        "Top 5 Most Outstanding Students in Engineering Fall 2024 Semester",
+        "Honor Roll for 3 consecutive semesters",
       ],
     },
   ];
 
   const certifications = [
     {
-      name: "React Developer Certification",
-      issuer: "Meta",
-      date: "2023",
-      credentialId: "META-REACT-2023-001",
-      image: "/placeholder.svg?height=60&width=60",
-      skills: ["React", "JSX", "Hooks", "State Management"],
-      link: "https://www.example.com/react-cert", // Example link
-    },
-    {
-      name: "AWS Certified Cloud Practitioner",
-      issuer: "Amazon Web Services",
-      date: "2023",
-      credentialId: "AWS-CCP-2023-456",
-      image: "/placeholder.svg?height=60&width=60",
-      skills: ["Cloud Computing", "AWS Services", "Security", "Pricing"],
-      link: "https://www.example.com/aws-cert", // Example link
-    },
-    {
-      name: "Google UX Design Certificate",
-      issuer: "Google",
-      date: "2022",
-      credentialId: "GOOGLE-UX-2022-789",
-      image: "/placeholder.svg?height=60&width=60",
-      skills: ["User Research", "Wireframing", "Prototyping", "Figma"],
-      link: "https://www.example.com/google-ux-cert", // Example link
-    },
-    {
-      name: "JavaScript Algorithms and Data Structures",
-      issuer: "freeCodeCamp",
-      date: "2022",
-      credentialId: "FCC-JS-2022-123",
-      image: "/placeholder.svg?height=60&width=60",
+      name: "Coursera - Amazon Junior Software Developer",
+      issuer: "Amazon",
+      date: " Mar 4, 2025",
+      credentialId: "AMAZON-JUNIOR-SOFTWARE-DEV",
+      image:
+        "https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~4OM0XYKGUZD1/CERTIFICATE_LANDING_PAGE~4OM0XYKGUZD1.jpeg",
       skills: [
-        "JavaScript",
-        "Algorithms",
-        "Data Structures",
-        "Problem Solving",
+        "Git (Version Control System)",
+        "Model View Controller",
+        "Software Development",
+        "SQL",
       ],
-      link: "https://www.example.com/fcc-js-cert", // Example link
+      link: "https://coursera.org/share/a9c1d39e3ba18a918b16bd7577fab99d",
+    },
+    {
+      name: "Coursera - Software Development Lifecycle",
+      issuer: "University of Minnesota",
+      date: " Apr 2, 2025",
+      credentialId: "SWE",
+      image:
+        "https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~PD4JT3KSVUFO/CERTIFICATE_LANDING_PAGE~PD4JT3KSVUFO.jpeg",
+      skills: [
+        "Continuous Integration",
+        "Scrum (Software Development)",
+        "Software Design Patterns",
+        "Agile Project Management",
+      ],
+      link: "https://coursera.org/share/f7e691c9d1cd35f4f7c4be56afc856be",
+    },
+    {
+      name: "Web Design for Everybody: Basics of Web Development & Coding",
+      issuer: "University of Michigan",
+      date: "Nov 27, 2024",
+      credentialId: "WEB-DESIGN-101",
+      image:
+        "https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~NNT6SOSV709G/CERTIFICATE_LANDING_PAGE~NNT6SOSV709G.jpeg",
+      skills: ["User Interface (UI)", "HTML", "Web Design", "JavaScript"],
+      link: "https://coursera.org/share/0ba4298ca926a0cb924afb39764c0da3",
+    },
+    {
+      name: "User Experience Research and Design",
+      issuer: "University of Michigan",
+      date: "May 30, 2025",
+      credentialId: "UX-RESEARCH-DESIGN",
+      image:
+        "https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~O0NI5PJIGUG3/CERTIFICATE_LANDING_PAGE~O0NI5PJIGUG3.jpeg",
+      skills: [
+        "Interviewing Skills",
+        "UI/UX Research",
+        "Usability",
+        "Design Strategies",
+      ],
+      link: "https://coursera.org/share/913a91b391041849596fcdc98abab6d6", // Example link
     },
   ];
 
   const projects = [
     {
-      title: "E-Commerce Platform",
+      title: "HIV and medical system ",
       description:
-        "A modern e-commerce platform built with React and Next.js, featuring payment integration and product management.",
-      image: "/placeholder.svg?height=200&width=300",
-      tech: ["React", "Next.js", "TypeScript", "Stripe"],
-      github: "#",
-      demo: "#",
+        "A modern HIV and medical system built with React and ReactJS, featuring patient management and appointment scheduling.",
+      image: hivImage,
+      tech: [
+        "ReactJS",
+        "TypeScript",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "React Hook Form",
+        "React Query",
+        "React-Router",
+        "Zod",
+        "JWT",
+        "OAuth 2.0",
+      ],
+      github:
+        "https://github.com/HoaiPhuongcoder/hiv-and-medical-system-frontend",
+      demo: "https://hcareplus.vercel.app/",
       featured: true,
     },
     {
-      title: "Task Management App",
+      title: "Social Media Backend",
       description:
-        "Intuitive task management application with drag & drop functionality and real-time collaboration.",
-      image: "/placeholder.svg?height=200&width=300",
-      tech: ["Vue.js", "Node.js", "Socket.io", "MongoDB"],
-      github: "#",
-      demo: "#",
+        "Interactive social media backend with user authentication, management profiles, post management",
+      image:
+        "https://th.bing.com/th/id/OIP.9jJoHcTU3SWUEEE6-aELPQHaDt?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      tech: [
+        "Node JS",
+        "TypeScript",
+        "ExpressJS",
+        "MongoDB",
+        "Express Validator",
+        "Docker",
+        "JWT",
+        "OAuth 2.0",
+        "WebSocket",
+        "Bcrypt",
+      ],
+      github: "https://github.com/HoaiPhuongcoder/social-media-backend",
+      demo: "https://github.com/HoaiPhuongcoder/social-media-backend",
       featured: true,
-    },
-    {
-      title: "Weather Dashboard",
-      description:
-        "Interactive weather dashboard with charts, 7-day forecast, and beautiful responsive interface.",
-      image: "/placeholder.svg?height=200&width=300",
-      tech: ["React", "D3.js", "OpenWeather API", "Tailwind"],
-      github: "#",
-      demo: "#",
-      featured: false,
     },
   ];
 
   const typingTexts = [
     "Frontend Developer",
-    "UI/UX Enthusiast",
     "React Specialist",
+    "Node.js Enthusiast",
     "Creative Coder",
   ];
 
+  const handleClickDownloadCV = () => {
+    window.open(
+      "https://www.topcv.vn/xem-cv/UVlSAwMGUVsGBFACUgIFVAkMXQBUBgUOUAxQBg7ffc"
+    );
+  };
+  const handleClickContactMe = () => {
+    window.open("mailto:nhphuong203204@gmail.com");
+  };
+  const handleClickFacebook = () => {
+    window.open("https://www.facebook.com/nhphuong203204");
+  };
+
+  const handleClickGithub = () => {
+    window.open("https://github.com/HoaiPhuongcoder");
+  };
   return (
     <div className="min-h-screen bg-black text-white relative overflow-x-hidden">
       <FloatingParticles />
@@ -226,7 +254,7 @@ export default function Portfolio() {
             <div className="mb-8">
               <div className="relative inline-block mb-6 p-3 rounded-full bg-gradient-to-br from-purple-600/20 to-pink-600/20 shadow-xl">
                 <Image
-                  src="/placeholder.svg?height=150&width=150"
+                  src="https://avatars.githubusercontent.com/u/108140080?s=400&u=dcdb044a2f26b90e81aa182dbe084358bc954c73&v=4"
                   alt="Profile"
                   width={150}
                   height={150}
@@ -260,6 +288,7 @@ export default function Portfolio() {
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Button
                     size="lg"
+                    onClick={handleClickDownloadCV}
                     className="gap-2 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transform hover:scale-105 transition-all duration-300 animate-glow"
                   >
                     <Download className="w-4 h-4" />
@@ -268,6 +297,7 @@ export default function Portfolio() {
                   <Button
                     variant="outline"
                     size="lg"
+                    onClick={handleClickContactMe}
                     className="gap-2 glass-effect border-purple-500/50 hover:bg-purple-500/20 transform hover:scale-105 transition-all duration-300 bg-transparent"
                   >
                     <Mail className="w-4 h-4" />
@@ -276,6 +306,7 @@ export default function Portfolio() {
                   <Button
                     variant="outline"
                     size="lg"
+                    onClick={handleClickGithub}
                     className="gap-2 glass-effect border-purple-500/50 hover:bg-purple-500/20 transform hover:scale-105 transition-all duration-300 bg-transparent"
                     asChild
                   >
@@ -291,6 +322,7 @@ export default function Portfolio() {
                   <Button
                     variant="outline"
                     size="lg"
+                    onClick={handleClickFacebook}
                     className="gap-2 glass-effect border-purple-500/50 hover:bg-purple-500/20 transform hover:scale-105 transition-all duration-300 bg-transparent"
                     asChild
                   >
@@ -328,20 +360,20 @@ export default function Portfolio() {
             {[
               {
                 icon: Code,
-                title: "Clean Code",
-                desc: "Writing maintainable, scalable code following industry best practices and standards.",
+                title: "Frontend Development",
+                desc: "Specializing in React, TypeScript, and modern frontend technologies to create dynamic and responsive user interfaces.",
                 delay: 0,
+              },
+              {
+                icon: Smartphone,
+                title: "Backend Development",
+                desc: "Building robust server-side applications with Node.js, Express.js, and database integration for full-stack solutions.",
+                delay: 200,
               },
               {
                 icon: Palette,
                 title: "UI/UX Design",
-                desc: "Creating intuitive user interfaces and exceptional user experiences.",
-                delay: 200,
-              },
-              {
-                icon: Smartphone,
-                title: "Responsive Design",
-                desc: "Building responsive web applications that work seamlessly across all devices.",
+                desc: "Creating intuitive user interfaces and exceptional user experiences with modern design principles and responsive layouts.",
                 delay: 400,
               },
             ].map((item, index) => (
@@ -503,9 +535,9 @@ export default function Portfolio() {
                         <Image
                           src={cert.image || "/placeholder.svg"}
                           alt={cert.issuer}
-                          width={60}
-                          height={60}
-                          className="rounded-lg border border-purple-500/30 group-hover:border-purple-400/50 transition-colors duration-300"
+                          width={100}
+                          height={100}
+                          className="rounded-lg border border-purple-500/30 object-cover group-hover:border-purple-400/50 transition-colors duration-300"
                         />
                       </div>
                       <div className="flex-1 min-w-0">
@@ -573,7 +605,7 @@ export default function Portfolio() {
             </h2>
           </ScrollReveal>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
             {projects.map((project, index) => (
               <ScrollReveal
                 key={index}
@@ -677,14 +709,13 @@ export default function Portfolio() {
               {[
                 {
                   icon: Mail,
-                  text: "alex.johnson@example.com",
-                  href: "mailto:alex.johnson@example.com",
+                  text: "nhphuong203204@gmail.com",
+                  href: "mailto:nhphuong203204@gmail.com",
                 },
-                { icon: Github, text: "GitHub", href: "https://github.com" },
                 {
-                  icon: Linkedin,
-                  text: "LinkedIn",
-                  href: "https://linkedin.com",
+                  icon: Github,
+                  text: "GitHub",
+                  href: "https://github.com/HoaiPhuongcoder",
                 },
               ].map((contact, index) => (
                 <Button
@@ -713,7 +744,7 @@ export default function Portfolio() {
       <footer className="py-8 px-4 border-t border-purple-500/30 glass-effect">
         <div className="container mx-auto text-center text-gray-400">
           <ScrollReveal animation="fade-in">
-            <p>&copy; 2024 Alex Johnson. All rights reserved.</p>
+            <p>&copy; 2025 Nguyen Hoai Phuong. All rights reserved.</p>
           </ScrollReveal>
         </div>
       </footer>
